@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c2b">
+  <meta name="description" content="Shop African and Caribbean pantry staples, vibrant fabrics, and natural beauty essentials at Divine Food Market.">
+  <title>Divine Food Market — Good things from home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>Good things from home, delivered to your door.</span>
+    <span class="announcement-note">Free delivery on orders over $60</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Divine Food Market home">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span class="brand-name">Divine Food Market</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#products">Featured</a>
+      <a href="#products">All aisles</a>
+      <a href="#products" data-category-link="Food">Pantry</a>
+      <a href="#products" data-category-link="Fabric">Fabrics</a>
+      <a href="#products" data-category-link="Beauty">Beauty</a>
+    </nav>
+
+    <a class="basket-link" href="#products" aria-label="Basket, 0 items">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 8h16l-1.5 12h-13L4 8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M9 9V6a3 3 0 0 1 6 0v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+      <span>Basket</span>
+      <span class="basket-count" id="basket-count">0</span>
+    </a>
+  </header>
+
+  <div class="market-ribbon" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> African &amp; Caribbean goods</p>
+        <h1 id="hero-title">Rooted in tradition.<br><em>Made for your table.</em></h1>
+        <p class="hero-description">Discover African and Caribbean ingredients, vibrant fabrics, and everyday favorites that bring a little taste of home to your table.</p>
+        <a class="primary-button" href="#products">Explore the collection <span aria-hidden="true">↗</span></a>
+        <div class="hero-note">
+          <span class="avatar-stack" aria-hidden="true"><i>B</i><i>A</i><i>K</i></span>
+          <span>Loved by our community, shared with care</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="A colorful collection of African and Caribbean-inspired pantry goods">
+        <div class="sun-disc"></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <span class="hero-spark spark-one" aria-hidden="true">✳</span>
+        <span class="hero-spark spark-two" aria-hidden="true">✦</span>
+        <img class="hero-market-image" src="./images/surreal-african-market.png" alt="Surreal African market still life with spices, fabric, fruit, and woven baskets">
+        <div class="hero-bowl" aria-hidden="true"></div>
+        <div class="hero-sticker"><span>FROM OUR<br>ROOTS, WITH<br><b>LOVE</b></span></div>
+        <span class="hero-leaf leaf-one" aria-hidden="true">✦</span>
+        <span class="hero-leaf leaf-two" aria-hidden="true">✦</span>
+      </div>
+    </section>
+
+    <section class="perks" aria-label="Why shop with us">
+      <div class="perk"><span class="perk-icon">✳</span><span><b>Rooted in culture</b><small>Goods with a story to tell</small></span></div>
+      <span class="perk-divider" aria-hidden="true"></span>
+      <div class="perk"><span class="perk-icon">♡</span><span><b>Picked with care</b><small>Quality you can feel good about</small></span></div>
+      <span class="perk-divider" aria-hidden="true"></span>
+      <div class="perk"><span class="perk-icon">↗</span><span><b>Across the miles</b><small>A little closer to home</small></span></div>
+    </section>
+
+    <section class="shop-section" id="products" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Featured favorites</p>
+          <h2 id="products-title">A taste of <em>home.</em></h2>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span class="visually-hidden">Search products</span>
+          <input id="product-search" type="search" placeholder="Search all items..." autocomplete="off">
+        </label>
+      </div>
+
+      <div class="shop-toolbar">
+        <div class="category-filters" role="group" aria-label="Filter products by category">
+          <button class="filter-chip is-active" type="button" data-filter="All" aria-pressed="true">Everything <span>04</span></button>
+          <button class="filter-chip" type="button" data-filter="Food" aria-pressed="false">Pantry</button>
+          <button class="filter-chip" type="button" data-filter="Fabric" aria-pressed="false">Fabrics</button>
+          <button class="filter-chip" type="button" data-filter="Beauty" aria-pressed="false">Beauty</button>
+          <button class="filter-chip" type="button" data-filter="More" aria-pressed="false">More</button>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite">Showing 4 little treasures</p>
+      </div>
+
+      <div class="product-grid" id="product-list" aria-live="polite"></div>
+      <p class="catalog-note" id="catalog-note" hidden></p>
+      <p class="empty-state" id="empty-state" hidden>No treasures found just yet. Try another search.</p>
+    </section>
+
+    <section class="aisles-section" id="aisles" aria-labelledby="aisles-title">
+      <div class="aisles-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> From across Africa &amp; the Caribbean</p>
+        <h2 id="aisles-title">Explore all <em>our aisles.</em></h2>
+        <p>Discover pantry favorites, fresh produce, beauty essentials, fabrics, and more. Sample prices are in USD; final prices vary by brand, package size, and availability.</p>
+      </div>
+      <div class="aisle-grid">
+        <article class="aisle-card">
+          <div class="aisle-illustration staples" aria-hidden="true"><span>🌾</span></div>
+          <h3>Food staples &amp; grains</h3>
+          <ul>
+            <li>Garri (white and yellow) — from $18.56</li>
+            <li>Fufu flour, pounded yam flour, amala (yam, cassava, and plantain flour) — from $9.99</li>
+            <li>Semolina, cornmeal, pap/ogi, millet, sorghum — from $5.49</li>
+            <li>Rice (Ofada, parboiled), beans (black-eyed peas, brown beans), cowpeas — from $4.99</li>
+            <li>Dried cassava, tapioca, cassava leaves, plantain chips and flour — from $3.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration oils" aria-hidden="true"><span>🫙</span></div>
+          <h3>Oils, sauces &amp; condiments</h3>
+          <ul>
+            <li>Red palm oil, groundnut oil, coconut oil, cooking-grade shea butter — from $6.99</li>
+            <li>Shito, pepper sauce, suya spice (yaji), harissa — from $4.49</li>
+            <li>Tomato paste, seasoning cubes (Maggi, Knorr), curry powder, thyme — from $1.99</li>
+            <li>Dawadawa/iru (locust beans), ogiri, ogbono — from $5.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration soup" aria-hidden="true"><span>🍲</span></div>
+          <h3>Soup ingredients</h3>
+          <ul>
+            <li>Egusi (melon seeds), ogbono (wild mango seeds), okra (fresh, dried, frozen) — from $5.99</li>
+            <li>Ugu (pumpkin leaves), bitter leaf, spinach (efo), moringa, scent leaf — from $3.99</li>
+            <li>Crayfish (ground and whole), stockfish, dried fish, smoked fish — from $6.99</li>
+            <li>Palm nut cream, banga concentrate — from $4.49</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration fish" aria-hidden="true"><span>🐟</span></div>
+          <h3>Meat, fish &amp; frozen</h3>
+          <ul>
+            <li>Goat meat, oxtail, tripe (shaki), cow skin (ponmo), turkey, smoked turkey — from $8.99/lb</li>
+            <li>Tilapia, croaker, catfish, mackerel (titus), snails — from $7.99/lb</li>
+            <li>Frozen yam, plantain, cassava, okra, jollof mixes — from $4.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration produce" aria-hidden="true"><span>🥭</span></div>
+          <h3>Fresh produce</h3>
+          <ul>
+            <li>Yam, cocoyam, sweet potato, plantain, cassava — from $1.49/lb</li>
+            <li>Scotch bonnet and habanero peppers, ginger, garlic, onions — from $1.99</li>
+            <li>Garden eggs, bitter kola, kola nut, African pear (ube), African star apple (agbalumo) — from $4.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration spices" aria-hidden="true"><span>🌶️</span></div>
+          <h3>Spices &amp; herbs</h3>
+          <ul>
+            <li>Uziza, uda, grains of paradise (alligator pepper), ehuru (calabash nutmeg) — from $3.99</li>
+            <li>Cloves, cinnamon, dried hibiscus (zobo/sobolo), ginger powder — from $2.99</li>
+            <li>Berbere, ras el hanout, and other regional blends — from $4.49</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration snacks" aria-hidden="true"><span>🍪</span></div>
+          <h3>Snacks &amp; sweets</h3>
+          <ul>
+            <li>Chin chin, puff puff mix, plantain chips, kuli-kuli, groundnut (peanut) brittle — from $2.49</li>
+            <li>Biscuits and cookies, Gala sausage rolls, meat pies — from $1.99</li>
+            <li>Tiger nuts, coconut candy, Bonbon, Roses — from $2.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration beverages" aria-hidden="true"><span>🧃</span></div>
+          <h3>Beverages</h3>
+          <ul>
+            <li>Malta Guinness, Maltina, Supermalt, Ribena, Fanta and Coca-Cola (imported versions) — from $1.99</li>
+            <li>Zobo (hibiscus) drink, tiger nut milk (kunu, kunun aya), non-alcoholic palm wine — from $3.49</li>
+            <li>Milo, Ovaltine, Bournvita, Nescafé, Lipton and Ghana teas — from $4.49</li>
+            <li>Evaporated milk (Peak, Carnation) and powdered milk — from $2.49</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration beauty" aria-hidden="true"><span>🧴</span></div>
+          <h3>Beauty &amp; personal care</h3>
+          <ul>
+            <li>Raw shea butter, African black soap, cocoa butter, coconut oil — from $5.99</li>
+            <li>Edge control, relaxers, braiding hair, hair extensions, wigs, gele and head ties — from $4.99</li>
+            <li>Lux, Dudu-Osun, Nubian Heritage, and other regional skin-care brands — from $2.49</li>
+            <li>Fragrance oils and incense (e.g., attar, ọdẹ) — from $3.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration fabrics" aria-hidden="true"><span>🧵</span></div>
+          <h3>Fabrics, clothing &amp; accessories</h3>
+          <ul>
+            <li>Ankara/wax print, kente, aso-oke, lace, George fabric, Adire, Dashiki fabric — from $12.99/yard</li>
+            <li>Agbada, kaftans, boubous, dresses, men’s shirts — from $34.99</li>
+            <li>Headwraps (gele), beaded jewelry, bags, sandals, and leather goods — from $9.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration kitchen" aria-hidden="true"><span>🥣</span></div>
+          <h3>Home &amp; kitchen</h3>
+          <ul>
+            <li>Mortar and pestle, wooden spoons, calabash bowls, hand-carved wooden items — from $5.99</li>
+            <li>Aluminum pots, enamel bowls, mortar for pounding yam, fufu pots — from $14.99</li>
+            <li>Woven baskets, mats, brooms, and cooking stones — from $7.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration wellness" aria-hidden="true"><span>🌿</span></div>
+          <h3>Health &amp; wellness</h3>
+          <ul>
+            <li>Herbal teas and bitters, moringa powder, bitter kola, ginger teas — from $4.49</li>
+            <li>Traditional remedies and natural supplements; labeling and local requirements vary — from $6.99</li>
+          </ul>
+        </article>
+        <article class="aisle-card">
+          <div class="aisle-illustration culture" aria-hidden="true"><span>🥁</span></div>
+          <h3>Cultural &amp; household goods</h3>
+          <ul>
+            <li>Art, masks, carvings, and drums — from $14.99</li>
+            <li>Books, music, and Nollywood movies — from $5.99</li>
+            <li>Greeting cards and gifts for weddings, naming ceremonies, and holidays — from $2.99</li>
+            <li>Prepaid phone cards and money transfer services (in-store) — service rates vary</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-note">
+      <span class="closing-flower" aria-hidden="true">✳</span>
+      <p>Every good thing carries a piece of <em>home.</em></p>
+      <a href="#products" aria-label="Explore the collection">Find yours <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#" aria-label="Divine Food Market home">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span class="brand-name">Divine Food Market</span>
+    </a>
+    <p>Made with love, wherever you call home.</p>
+    <span class="footer-copy">© 2026 Divine Food Market · <a href="credits.html">Photo credits</a></span>
+  </footer>
+
+  <div class="toast" id="basket-message" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
